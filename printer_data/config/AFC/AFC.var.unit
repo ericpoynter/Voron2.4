@@ -33,7 +33,7 @@
             "runout_lane": null,
             "filament_status": "Ready",
             "filament_status_led": "#00ff00",
-            "status": "Tool Loading",
+            "status": "Ejecting",
             "dist_hub": 136.27,
             "td1_data": {}
         },
