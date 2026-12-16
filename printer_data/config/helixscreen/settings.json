@@ -94,6 +94,7 @@
           ],
           "filament_sensors": [
             "filament_switch_sensor extruder_tool_start",
+            "filament_switch_sensor extruder_tool_end",
             "filament_switch_sensor lane1_prep",
             "filament_switch_sensor lane1_load",
             "filament_switch_sensor lane2_prep",
@@ -128,7 +129,7 @@
             "temperature_sensor Octopus",
             "temperature_sensor NHK_TH"
           ],
-          "timestamp": "2026-12-16T16:20:23Z"
+          "timestamp": "2026-12-16T19:32:02Z"
         },
         "optional": []
       },
