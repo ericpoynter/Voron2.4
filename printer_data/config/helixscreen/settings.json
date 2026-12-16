@@ -75,7 +75,7 @@
       },
       "extra_sensors": {},
       "fans": {
-        "chamber": "",
+        "chamber": "fan_generic chamber_filter",
         "exhaust": "",
         "hotend": "heater_fan hotend_fan",
         "part": "fan"
@@ -130,7 +130,7 @@
             "temperature_sensor Octopus",
             "temperature_sensor NHK_TH"
           ],
-          "timestamp": "2026-12-16T19:51:26Z"
+          "timestamp": "2026-12-16T19:51:53Z"
         },
         "optional": []
       },
@@ -145,6 +145,11 @@
           "SET_LOGO_LEDS",
           "SET_NOZZLE_LEDS"
         ],
+        "auto_state": {
+          "strips": [
+            "neopixel _chamber_leds"
+          ]
+        },
         "color_presets": [
           "#FF4444",
           "#FF6B35",
@@ -158,6 +163,7 @@
         "last_color": "#FFFFFF",
         "last_white": 0.0,
         "led_on_at_start": false,
+        "light_button_pending": "neopixel _chamber_leds",
         "macro_devices": [
           {
             "name": "Chamber Lights",
@@ -186,7 +192,7 @@
         ],
         "selected": [],
         "startup_brightness": 80,
-        "strip": ""
+        "strip": "neopixel _chamber_leds"
       },
       "maintenance": {
         "meters": {
@@ -209,7 +215,7 @@
         "total_h": 0.0
       },
       "moonraker_api_key": false,
-      "moonraker_host": "127.0.0.1",
+      "moonraker_host": "192.168.1.25",
       "moonraker_port": 7125,
       "motion": {
         "bed_map_clearance": 5,
