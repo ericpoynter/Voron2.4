@@ -23,7 +23,7 @@
     "gpu_blur_blocked": false,
     "screensaver_type": "fireworks",
     "sleep_sec": 0,
-    "sleep_while_printing": true
+    "sleep_while_printing": false
   },
   "gcode_viewer": {
     "tube_sides": 4
@@ -83,6 +83,19 @@
         "temp_bucket": 2,
         "timestamp": 1797455636,
         "total": 185,
+        "window": 1
+      },
+      {
+        "heating": 149,
+        "phases": {
+          "BED_MESH": 13,
+          "CLEANING": 28,
+          "HOMING": 26,
+          "QGL": 5
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797459346,
+        "total": 215,
         "window": 1
       }
     ]
@@ -245,20 +258,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 1.0963888888889661
+            "used_h": 4.7963888888895445
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 1.0963888888889661
+            "used_h": 4.7963888888895445
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 1.0963888888889661
+            "used_h": 4.7963888888895445
           }
         },
-        "total_h": 1.0963888888889661
+        "total_h": 4.7963888888895445
       },
       "moonraker_api_key": false,
       "moonraker_host": "192.168.1.25",
@@ -391,7 +404,10 @@
         "hotend": "extruder"
       },
       "type": "Voron 2.4",
-      "wizard_completed": true
+      "wizard_completed": true,
+      "z_offset": {
+        "step_index": 2
+      }
     },
     "show_printer_switcher": false
   },
@@ -402,7 +418,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.38381427526474
+        "heat_rate": 0.3913023769855499
+      },
+      "heater_bed": {
+        "heat_rate": 2.322166919708252
       }
     }
   },
