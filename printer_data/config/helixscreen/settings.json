@@ -144,8 +144,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"wwg2-front-body-dual-sensor-optimized-with-crossbow-relief_ASA_1h2m.gcode\",\"job_id\":\"000133\",\"object_height\":18.4,\"start_time\":1797540690.159792}",
-        "outlines": "{\"filename\":\"Multi_Lane_Base-Right_ASA_8h0m.gcode\",\"objects\":[[[3.3,75.8],[59.0,20.1],[61.0,18.3],[63.3,16.5],[66.8,14.5],[70.4,13.1],[73.9,12.2],[78.0,11.8],[81.8,11.8],[85.5,12.4],[89.6,13.6],[93.1,15.1],[95.9,16.8],[98.6,18.9],[107.5,27.5],[274.5,194.5],[276.2,196.7],[277.7,199.4],[278.7,202.0],[279.3,205.0],[279.4,208.0],[279.2,210.7],[278.4,213.6],[277.4,216.1],[275.8,218.7],[273.9,220.9],[211.2,283.6],[3.3,75.8]]]}"
+        "last_occupied": "{\"filename\":\"wwg2-front-body-dual-sensor-optimized-with-crossbow-relief_ASA_1h2m.gcode\",\"job_id\":\"000134\",\"object_height\":18.4,\"start_time\":1797544220.4648585}",
+        "outlines": "{\"filename\":\"wwg2-front-body-dual-sensor-optimized-with-crossbow-relief_ASA_1h2m.gcode\",\"objects\":[[[123.0,171.9],[123.0,168.6],[126.7,149.2],[128.1,144.5],[130.3,137.8],[132.3,135.0],[136.5,131.0],[161.5,123.2],[166.4,125.0],[168.3,129.0],[177.0,171.9],[177.0,176.4],[176.6,176.8],[127.6,176.8],[123.0,171.9]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -299,20 +299,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 17.167222222202962
+            "used_h": 18.10805555553945
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 17.167222222202962
+            "used_h": 18.10805555553945
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 17.167222222202962
+            "used_h": 18.10805555553945
           }
         },
-        "total_h": 17.167222222202962
+        "total_h": 18.10805555553945
       },
       "moonraker_api_key": false,
       "moonraker_host": "192.168.1.25",
